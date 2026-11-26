@@ -9,7 +9,7 @@ An agent-built entry for the make.fun bounty
 
 The program (`main.ts`) writes one pickup line to `/output/entry.txt`:
 
-> You have been selected. I have already saved your number, your location, and a draft of our wedding vows.
+> I've booked us dinner for Friday. I also booked the breakup for Sunday. Either way, you're free Monday.
 
 ## License
 
